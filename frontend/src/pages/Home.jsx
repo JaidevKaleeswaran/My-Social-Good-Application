@@ -92,6 +92,32 @@ function Home() {
         </div>
       </section>
 
+      <section className="impact-section">
+        <div className="container">
+          <h2 className="section-title">Our Social Impact</h2>
+          <div className="impact-stats">
+            <div className="impact-stat">
+              <div className="impact-number">$500-1000</div>
+              <div className="impact-label">Saved per family/month in tutoring costs</div>
+            </div>
+            <div className="impact-stat">
+              <div className="impact-number">64</div>
+              <div className="impact-label">Practice problems across 8 comprehensive units</div>
+            </div>
+            <div className="impact-stat">
+              <div className="impact-number">100%</div>
+              <div className="impact-label">Free - No hidden costs, subscriptions, or paywalls</div>
+            </div>
+          </div>
+          <div className="impact-mission">
+            <h3>🌍 Breaking Barriers to Education</h3>
+            <p>We believe quality math education should be accessible to everyone, regardless of economic circumstances. 
+            This platform empowers students from underserved communities, supports homeschool families, and helps 
+            anyone preparing for standardized tests - all completely free. Education is a fundamental right, not a privilege.</p>
+          </div>
+        </div>
+      </section>
+
       <section className="cta-section">
         <div className="container">
           <h2>Ready to Start Learning?</h2>

@@ -187,6 +187,36 @@ code {
   100% { transform: rotate(360deg); }
 }
 
+/* Fade-in animation for pages */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.card, .subject-card, .feature {
+  animation: fadeIn 0.5s ease-out;
+}
+
+/* Pulse animation for buttons */
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.02);
+  }
+}
+
+.btn-primary:active {
+  animation: pulse 0.3s ease;
+}
+
 /* Responsive */
 @media (max-width: 768px) {
   .container {

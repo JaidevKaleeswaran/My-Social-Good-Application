@@ -4,6 +4,8 @@ from pydantic import BaseModel, EmailStr
 from typing import Optional
 from lessons import LESSONS
 from problems import PROBLEMS
+from study_tips import STUDY_TIPS
+from chatbot import math_tutor
 
 app = FastAPI(title="Math Lessons API")
 
@@ -25,6 +27,12 @@ class SignUpRequest(BaseModel):
 class ValidateRequest(BaseModel):
     problem_id: str
     selected_answer: int
+
+
+class ChatRequest(BaseModel):
+    question: str
+    subject: str
+    unit_id: Optional[str] = None
 
 
 @app.get("/")
@@ -96,4 +104,27 @@ def signup(request: SignUpRequest):
             "email": request.email
         }
     }
+
+
+@app.get("/api/study-tips/{subject}")
+def get_study_tips(subject: str):
+    """Get AI-generated study tips for a subject"""
+    subject_lower = subject.lower()
+    if subject_lower not in STUDY_TIPS:
+        raise HTTPException(status_code=404, detail="Subject not found")
+    return STUDY_TIPS[subject_lower]
+
+
+@app.post("/api/chat")
+def chat_with_tutor(request: ChatRequest):
+    """AI chatbot tutor endpoint - provides intelligent math help"""
+    try:
+        response = math_tutor.get_response(
+            question=request.question,
+            subject=request.subject,
+            unit_id=request.unit_id
+        )
+        return response
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=f"Error processing chat: {str(e)}")
 

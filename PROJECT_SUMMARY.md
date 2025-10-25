@@ -12,7 +12,8 @@ A fully functional free online math learning platform has been successfully buil
 - **Components**: 4 (Navigation, LessonContent, PracticeProblem, ProgressChart)
 - **Subjects**: 3 (Algebra, Trigonometry, Calculus)
 - **Total Units**: 8 across all subjects
-- **Practice Problems**: 24 (2-3 per unit)
+- **Practice Problems**: 64 (8 per unit)
+- **AI Study Tips**: 15 total (5 per subject)
 
 ## 🎯 Features Implemented
 

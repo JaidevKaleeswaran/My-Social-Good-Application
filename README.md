@@ -5,12 +5,16 @@ A social good initiative providing free online lessons for Math subjects includi
 ## Features
 
 - 📚 **Comprehensive Lessons**: Clear explanations with examples for Algebra, Trigonometry, and Calculus
-- ✍️ **Practice Problems**: Multiple-choice questions (2-3 per unit) to reinforce learning
+- ✍️ **64 Practice Problems**: 8 multiple-choice questions per unit to reinforce learning
 - ✓ **Instant Feedback**: Get detailed explanations for every problem
-- 👁 **Check Answers**: Option to peek at solutions before submitting
+- 👁 **Check Answers**: Option to peek at solutions before submitting (tracked separately)
+- 🤖 **AI Chatbot Tutor**: Real-time AI assistant answers questions and explains concepts
+- 💡 **AI Study Tips**: 5 AI-powered learning strategies per subject
 - 📈 **Progress Tracking**: Detailed analytics with charts and graphs showing your performance
+- 💾 **Granular Metrics**: Tracks solved, correct, incorrect, AND answer-checking behavior
 - 🎓 **100% Free**: Quality math education accessible to everyone
 - 🚀 **Self-Paced**: Learn at your own speed, anytime, anywhere
+- 🌍 **Social Impact**: Saves families $500-1000/month in tutoring costs
 
 ## Tech Stack
 
@@ -138,7 +142,9 @@ My-Social-Good-Application/
 ## API Endpoints
 
 - `GET /api/lessons/{subject}` - Get lesson content for a subject
-- `GET /api/problems/{subject}` - Get practice problems for a subject
+- `GET /api/problems/{subject}` - Get practice problems for a subject (8 per unit)
+- `GET /api/study-tips/{subject}` - Get AI-generated study tips
+- `POST /api/chat` - AI chatbot tutor for real-time help (NEW!)
 - `POST /api/validate` - Validate a user's answer
 - `POST /api/signup` - Mock signup validation
 

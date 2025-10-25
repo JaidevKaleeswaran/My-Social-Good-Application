@@ -2,6 +2,8 @@ import { useState, useEffect } from 'react';
 import axios from 'axios';
 import LessonContent from '../components/LessonContent';
 import PracticeProblem from '../components/PracticeProblem';
+import StudyTips from '../components/StudyTips';
+import ChatBot from '../components/ChatBot';
 import './SubjectPage.css';
 
 function Calculus() {
@@ -78,8 +80,11 @@ function Calculus() {
 
   return (
     <div className="subject-page">
+      <ChatBot subject="calculus" unitId={currentUnit.id} />
       <div className="container">
         <h1 className="subject-title calc-theme">∫ Calculus</h1>
+        
+        <StudyTips subject="calculus" />
         
         <div className="unit-selector">
           {lessons.units.map((unit, index) => (
