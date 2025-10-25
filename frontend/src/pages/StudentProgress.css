@@ -1,0 +1,238 @@
+.progress-page {
+  min-height: calc(100vh - 100px);
+  padding: 40px 0;
+}
+
+.progress-title {
+  color: white;
+  font-size: 48px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 12px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.progress-subtitle {
+  color: white;
+  font-size: 20px;
+  text-align: center;
+  margin-bottom: 40px;
+  opacity: 0.95;
+}
+
+.overall-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 24px;
+  margin-bottom: 48px;
+}
+
+.stat-card {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  text-align: center;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-4px);
+}
+
+.stat-icon {
+  font-size: 36px;
+  margin-bottom: 12px;
+}
+
+.stat-value {
+  font-size: 36px;
+  font-weight: 700;
+  color: #2d3748;
+  margin-bottom: 8px;
+}
+
+.stat-label {
+  color: #718096;
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.stat-card.total {
+  border-top: 4px solid #667eea;
+}
+
+.stat-card.correct {
+  border-top: 4px solid #48bb78;
+}
+
+.stat-card.incorrect {
+  border-top: 4px solid #f56565;
+}
+
+.stat-card.checked {
+  border-top: 4px solid #ed8936;
+}
+
+.stat-card.rate {
+  border-top: 4px solid #9f7aea;
+}
+
+.subject-breakdown {
+  margin-top: 48px;
+}
+
+.subject-breakdown h2 {
+  color: white;
+  font-size: 32px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 32px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.subjects-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 24px;
+}
+
+.subject-progress-card {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  border-top: 4px solid;
+}
+
+.subject-progress-card.algebra {
+  border-top-color: #667eea;
+}
+
+.subject-progress-card.trigonometry {
+  border-top-color: #48bb78;
+}
+
+.subject-progress-card.calculus {
+  border-top-color: #ed8936;
+}
+
+.subject-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  padding-bottom: 16px;
+  border-bottom: 2px solid #e2e8f0;
+}
+
+.subject-header h3 {
+  color: #2d3748;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.subject-success-rate {
+  background: #edf2f7;
+  color: #667eea;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.subject-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.subject-stat {
+  text-align: center;
+}
+
+.subject-stat-value {
+  font-size: 28px;
+  font-weight: 700;
+  color: #2d3748;
+  margin-bottom: 4px;
+}
+
+.subject-stat-value.correct-text {
+  color: #48bb78;
+}
+
+.subject-stat-value.incorrect-text {
+  color: #f56565;
+}
+
+.subject-stat-value.checked-text {
+  color: #ed8936;
+}
+
+.subject-stat-label {
+  color: #718096;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 12px;
+  background: #e2e8f0;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  transition: width 0.5s ease;
+  border-radius: 6px;
+}
+
+.progress-bar-fill.correct-bg {
+  background: linear-gradient(90deg, #48bb78 0%, #38a169 100%);
+}
+
+.no-progress-message {
+  background: white;
+  border-radius: 12px;
+  padding: 48px;
+  text-align: center;
+  margin-top: 48px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.no-progress-message h3 {
+  color: #2d3748;
+  font-size: 28px;
+  margin-bottom: 12px;
+}
+
+.no-progress-message p {
+  color: #718096;
+  font-size: 18px;
+}
+
+@media (max-width: 768px) {
+  .progress-title {
+    font-size: 36px;
+  }
+  
+  .overall-stats {
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  }
+  
+  .subject-stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .subjects-list {
+    grid-template-columns: 1fr;
+  }
+}
+
